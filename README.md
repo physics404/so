@@ -13,7 +13,7 @@
 [s3]: https://img.shields.io/badge/license-MIT-blue.svg
 [l3]: ./LICENSE
 
-<h5 align="center"> A terminal interface for StackOverflow written in Rust </h5>
+<h5 align="center"> A terminal interface for StackOverflow written in Rust (original project from [samtay](https://github.com/samtay/so)</h5>
 
 <h1 align="center">
 
@@ -41,7 +41,7 @@ $ so -e google -s askubuntu -s stackoverflow -s unix how do i install linux
 ## installation
 
 #### from source
-For any OS you can install the crate [so](https://crates.io/crates/so) directly:
+For any OS you can install the crate [so](https://crates.io/crates/so-cli) directly:
 ```
 # everything but windows
 cargo install so-cli
@@ -54,7 +54,7 @@ backend](#selecting-a-backend).
 
 #### release binaries
 Static binaries are available on the [releases
-page](https://github.com/samtay/so/releases) for common Linux, MacOS, and
+page](https://github.com/physics404/so/releases) for common Linux, MacOS, and
 Windows targets. You can quickly install the one you need to directory `DEST`
 with:
 ```bash
