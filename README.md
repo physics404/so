@@ -7,7 +7,7 @@
 [s0]: https://github.com/samtay/so/actions/workflows/ci.yml/badge.svg
 [l0]: https://github.com/samtay/so/actions/workflows/ci.yml
 [s1]: https://ci.appveyor.com/api/projects/status/pu7e63f2sqq6x1iq/branch/master?svg=true
-[l1]: https://ci.appveyor.com/project/samtay/so/branch/master
+[l1]: https://ci.appveyor.com/project/physics404/so/branch/master
 [s2]: https://img.shields.io/crates/v/so.svg
 [l2]: https://crates.io/crates/so
 [s3]: https://img.shields.io/badge/license-MIT-blue.svg
