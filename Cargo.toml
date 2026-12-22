@@ -4,7 +4,6 @@ version = "0.4.12"
 license = "MIT"
 description = "A terminal interface for StackOverflow"
 readme = "README.md"
-homepage = "https://github.com/physics404/so"
 repository = "https://github.com/physics404/so"
 keywords = ["cli", "tui", "stackoverflow", "stackexchange"]
 categories = ["command-line-utilities"]
