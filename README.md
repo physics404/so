@@ -13,7 +13,7 @@
 [s3]: https://img.shields.io/badge/license-MIT-blue.svg
 [l3]: ./LICENSE
 
-<h5 align="center"> A terminal interface for StackOverflow written in Rust (original project from [samtay](https://github.com/samtay/so)</h5>
+<h5 align="center"> A terminal interface for StackOverflow written in Rust (original project from samtay https://github.com/samtay/so </h5>
 
 <h1 align="center">
 
