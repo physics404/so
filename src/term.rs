@@ -4,6 +4,7 @@ use crossterm::style::{Color, Print};
 use crossterm::terminal::ClearType;
 use crossterm::{cursor, execute, terminal};
 use futures::Future;
+use termimad::crossterm::style::Color::{self as OtherColor, Black, Cyan, White};
 use std::io::stderr;
 use termimad::{CompoundStyle, LineStyle, MadSkin};
 use tokio::sync::{
@@ -41,9 +42,9 @@ struct Spinner {
 impl Term {
     pub fn new() -> Self {
         let skin = MadSkin {
-            inline_code: CompoundStyle::with_fg(Color::Cyan),
+            inline_code: CompoundStyle::with_fg(Cyan),
             code_block: LineStyle {
-                compound_style: CompoundStyle::with_fg(Color::Cyan),
+                compound_style: CompoundStyle::with_fg(Cyan),
                 ..Default::default()
             },
             ..Default::default()

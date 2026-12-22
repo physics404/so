@@ -100,7 +100,7 @@ fi
 
 if [ -z ${tag-} ]; then
   tag=$(
-    curl --silent "https://api.github.com/repos/samtay/so/releases/latest" |
+    curl --silent "https://api.github.com/repos/physics404/so/releases/latest" |
       grep '"tag_name":' |
       sed -E 's/.*"([^"]+)".*/\1/'
   )

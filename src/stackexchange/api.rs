@@ -10,7 +10,7 @@ use crate::tui::markdown;
 
 /// StackExchange API v2.2 URL
 const SE_API_URL: &str = "https://api.stackexchange.com";
-const SE_API_VERSION: &str = "2.2";
+const SE_API_VERSION: &str = "2.3";
 
 /// Filter generated to include only the fields needed to populate
 /// the structs below. Go here to make new filters:
@@ -214,7 +214,7 @@ mod tests {
     fn test_stackexchange_url() {
         assert_eq!(
             stackexchange_url("some/endpoint").as_str(),
-            "https://api.stackexchange.com/2.2/some/endpoint"
+            "https://api.stackexchange.com/2.3/some/endpoint"
         )
     }
 }

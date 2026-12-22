@@ -1,14 +1,14 @@
 [package]
 name = "so"
-version = "0.4.10"
+version = "0.4.11"
 license = "MIT"
 description = "A terminal interface for StackOverflow"
 readme = "README.md"
-homepage = "https://github.com/samtay/so"
-repository = "https://github.com/samtay/so"
+homepage = "https://github.com/physics404/so"
+repository = "https://github.com/physics404/so"
 keywords = ["cli", "tui", "stackoverflow", "stackexchange"]
 categories = ["command-line-utilities"]
-authors = ["Sam Tay <sam.chong.tay@pm.me>"]
+authors = ["PhysX <contact@phys-lab.net>"]
 edition = "2018"
 include = ["src/**/*", "themes/*", "LICENSE", "README.md", "CHANGELOG.md"]
 
@@ -32,8 +32,8 @@ harness = false
 [dependencies]
 anyhow = "1.0"
 clap = { version = "4.5.16", features = ["cargo", "string"] }
-crossterm = { version = "0.28.1", features = ["event-stream"] }
-directories = "5.0.1"
+crossterm = { version = "0.29.0", features = ["event-stream"] }
+directories = "6.0.0"
 env_logger = "0.11.5"
 futures = "0.3"
 lazy_static = "1.4"
