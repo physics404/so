@@ -40,53 +40,11 @@ $ so -e google -s askubuntu -s stackoverflow -s unix how do i install linux
 
 ## installation
 
-#### Arch Linux
-You can install the AUR package
-[so](https://aur.archlinux.org/packages/so/) (tracks latest release)
-or
-[so-git](https://aur.archlinux.org/packages/so-git/) (tracks master), e.g.
-```
-yay -S so-git
-```
-
-#### FreeBSD
-You can install the package [so](https://cgit.freebsd.org/ports/tree/www/so) via
-```
-pkg install so
-```
-
-#### NetBSD
-You can install the package [so](https://pkgsrc.se/www/so) via
-```
-pkgin install so
-```
-
-#### MacOS
-You can install the homebrew [formula](https://formulae.brew.sh/formula/so)
-```
-brew install so
-```
-
-Alternatively, you can use [MacPorts](https://www.macports.org) to install [so](https://ports.macports.org/port/so/):
-```
-sudo port install so
-```
-
-#### Windows
-If you have [scoop](https://scoop.sh/) you can install via the extras bucket:
-```shell
-# add extras bucket
-scoop bucket add extras
-
-# install so
-scoop install so
-```
-
 #### from source
 For any OS you can install the crate [so](https://crates.io/crates/so) directly:
 ```
 # everything but windows
-cargo install so
+cargo install so-cli
 
 # windows
 cargo install so --no-default-features --features windows
