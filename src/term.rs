@@ -4,7 +4,7 @@ use crossterm::style::{Color, Print};
 use crossterm::terminal::ClearType;
 use crossterm::{cursor, execute, terminal};
 use futures::Future;
-use termimad::crossterm::style::Color::{self as OtherColor, Black, Cyan, White};
+use termimad::crossterm::style::Color::Cyan;
 use std::io::stderr;
 use termimad::{CompoundStyle, LineStyle, MadSkin};
 use tokio::sync::{
@@ -52,7 +52,7 @@ impl Term {
         Term { skin }
     }
 
-    /// Print text to stdout
+    /// Print text to stdout!
     pub fn print(&self, text: &str) {
         self.skin.print_text(text)
     }

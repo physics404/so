@@ -2629,8 +2629,8 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b"
 
 [[package]]
-name = "so"
-version = "0.4.11"
+name = "so-cli"
+version = "0.4.12"
 dependencies = [
  "anyhow",
  "clap 4.6.10",

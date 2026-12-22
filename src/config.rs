@@ -50,7 +50,7 @@ impl Default for Config {
             limit: 20,
             lucky: true,
             sites: vec![String::from("stackoverflow")],
-            search_engine: SearchEngine::default(),
+            search_engine: SearchEngine::StackExchange,
             copy_cmd: Some(String::from(if cfg!(target_os = "macos") {
                 "pbcopy"
             } else if cfg!(target_os = "windows") {
