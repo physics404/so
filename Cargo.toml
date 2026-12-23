@@ -12,8 +12,8 @@ edition = "2018"
 include = ["src/**/*", "themes/*", "LICENSE", "README.md", "CHANGELOG.md"]
 
 [badges]
-appveyor = { repository = "samtay/so", branch = "master", service = "github" }
-travis-ci = { repository = "samtay/so", branch = "master" }
+appveyor = { repository = "physics404/so", branch = "master", service = "github" }
+travis-ci = { repository = "physics404/so", branch = "master" }
 
 [dev-dependencies]
 criterion = "0.3"
